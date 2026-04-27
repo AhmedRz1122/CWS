@@ -1,0 +1,13 @@
+/venv/
+/env/
+/env.example
+/env.local
+/venv/
+.env
+/pycache/
+/__pycache__/
+/build/
+/dist/
+/node_modules/
+/package-lock.json
+/tests/__pycache__/
