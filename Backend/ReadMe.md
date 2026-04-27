@@ -5,20 +5,20 @@ Follow these steps from the `Backend` folder.
 ## 1) Create a virtual environment
 
 ```powershell
-py -m venv .venv
+py -m venv venv
 ```
 
 ## 2) Activate the virtual environment
 
 ```powershell
-.\.venv\Scripts\Activate.ps1
+.\venv\Scripts\activate
 ```
 
 If PowerShell blocks scripts, run:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\.venv\Scripts\Activate.ps1
+.\venv\Scripts\activate
 ```
 
 ## 3) Install dependencies
